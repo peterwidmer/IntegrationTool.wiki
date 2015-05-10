@@ -8,7 +8,7 @@ Add more configuration possibilities to the Mssql-connection Module
   
 **Medium**  
 Create a new Transformation Module to support calculation/math  
-Create a new Step Module to execute Batch-Commands  
+Create a new Step Module to execute Batch-Commands _(**Peter**)_
 Create a new Step Module to execute ODBC-Commands (Similar to Execute Mssql Commands) 
 
 **Difficult** 
