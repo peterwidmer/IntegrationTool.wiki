@@ -3,7 +3,7 @@ Welcome to the IntegrationTool wiki!
 I'd like to use this plattform to provide a little roadmap/ideas I see for the Integration Tool. If you have any ideas, please feel free to extend this list!
 
 **Easy**  
-Add more  functionality to the String Transformation Module _(Assigned: **bhanuprathap121**)_  
+Add more  functionality to the String Transformation Module _(**bhanuprathap121**)_  
 Add more configuration possibilities to the Mssql-connection Module  
   
 **Medium**  
